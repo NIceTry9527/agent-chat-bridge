@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Chat Bridge"
+  short_description: "复制本机对话、查看续聊命令并管理向 Codex 的自动导入"
+  default_prompt: "请用 $agent-chat-bridge 打开本机对话互转面板。"

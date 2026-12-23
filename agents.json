@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "agents": [
+    { "id": "dsh", "label": "DSH", "auto": true },
+    { "id": "codex", "label": "Codex", "auto": false },
+    { "id": "claude", "label": "Claude Code", "auto": true },
+    { "id": "gemini", "label": "Gemini CLI", "auto": true },
+    { "id": "pi", "label": "Pi", "auto": true },
+    { "id": "sample-json", "label": "Sample JSON", "auto": false, "module": "sample-json.mjs", "enabled": false }
+  ]
+}

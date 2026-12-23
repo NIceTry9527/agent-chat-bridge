@@ -1,0 +1,16 @@
+{
+  "name": "agent-chat-bridge",
+  "version": "3.1.0",
+  "description": "Copy local AI conversations between Codex, DSH, Claude Code, Gemini CLI and Pi on Windows.",
+  "private": true,
+  "license": "MIT",
+  "engines": {"node": ">=24"},
+  "os": ["win32"],
+  "scripts": {
+    "test": "node --test --test-concurrency=2 tests/test-*.mjs",
+    "test:ui": "powershell.exe -NoProfile -NonInteractive -STA -File ./panel.ps1 -SelfTest",
+    "test:install": "powershell.exe -NoProfile -NonInteractive -File ./tests/install.ps1",
+    "check:privacy": "node scripts/check-release.mjs",
+    "check": "npm run check:privacy && npm test && npm run test:install && npm run test:ui"
+  }
+}
