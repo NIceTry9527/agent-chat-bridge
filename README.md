@@ -1,5 +1,8 @@
 # Agent Chat Bridge
 
+> ## 🌐 [👉 Switch to English README](README.en.md)
+
+
 [English](README.en.md) · [新增 Agent](docs/adding-an-agent.md) · [隐私说明](docs/privacy.md) · [测试方法](docs/testing.md) · [MIT](LICENSE)
 
 在 Windows 上把一段本机对话复制到另一个 AI 编程助手，保留原对话。可以把 Codex 的讨论交给 Gemini CLI 接着做，也可以把 Claude Code 的方案带回 DSH。五个内置 Agent 之间支持 **20 个手动复制方向**。

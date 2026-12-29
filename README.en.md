@@ -1,5 +1,8 @@
 # Agent Chat Bridge
 
+> ## 🌐 [👉 点击切换到中文版 README](README.md)
+
+
 [中文](README.md) · [Adapter guide](docs/adding-an-agent.md) · [Privacy](docs/privacy.md) · [MIT](LICENSE)
 
 Copy selected local conversations between Codex, DSH, Claude Code, Gemini CLI and Pi on Windows. All 20 directed pairs support manual transfer. The Chinese desktop panel supports title search, multi-select and destination selection.
